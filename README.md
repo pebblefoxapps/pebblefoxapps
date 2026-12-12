@@ -5,7 +5,7 @@ I'm a developer from Malaysia building practical AI tools, with a focus on expla
 **What I'm working on**
 
 - [**Smart Resume Analyser**](https://github.com/pebblefoxapps/smart-resume-analyser): a resume checker that gives a transparent, rule-based ATS-readiness score, suggestions grounded in your own resume, and live Malaysian job matches. Python, Flask, spaCy, Sentence Transformers.
-- **Resume ATS Checker** on [Agensi](https://www.agensi.io): the same scoring and job matching, packaged as a skill for AI agents like Claude Code, Codex and Cursor.
+- [**Resume ATS Checker**](https://www.agensi.io/skills/resume-ats-checker) on Agensi: the same scoring and job matching, packaged as a skill for AI agents like Claude Code, Codex and Cursor.
 - A mobile app (coming soon).
 
 **Tools I use**
