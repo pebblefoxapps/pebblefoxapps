@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Pebblefox 🦊
 
-<!--
-**pebblefoxapps/pebblefoxapps** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a developer from Malaysia building practical AI tools, with a focus on explainable software for job seekers.
 
-Here are some ideas to get you started:
+**What I'm working on**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [**Smart Resume Analyser**](https://github.com/pebblefoxapps/smart-resume-analyser): a resume checker that gives a transparent, rule-based ATS-readiness score, suggestions grounded in your own resume, and live Malaysian job matches. Python, Flask, spaCy, Sentence Transformers.
+- **Resume ATS Checker** on [Agensi](https://www.agensi.io): the same scoring and job matching, packaged as a skill for AI agents like Claude Code, Codex and Cursor.
+- A mobile app (coming soon).
+
+**Tools I use**
+
+Python · Flask · JavaScript · HTML/CSS · Tailwind CSS · SQL · spaCy · scikit-learn · Sentence Transformers · Git
